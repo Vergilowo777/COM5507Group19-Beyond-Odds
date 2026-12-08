@@ -1,0 +1,84 @@
+{
+  "collection_filters": {
+    "start_date_min": "2026-10-01T00:00:00Z",
+    "start_date_max": "2026-11-07T00:00:00Z",
+    "order": "id",
+    "ascending": false,
+    "ignore_env_proxies": true
+  },
+  "created_at_utc": "2026-11-06T11:28:26+00:00",
+  "scope": "NBA game events",
+  "market_filter": "moneyline",
+  "event_count": 20,
+  "market_count": 9,
+  "markets_trade_attempted": 9,
+  "trade_rows": 13452,
+  "price_rows": 196,
+  "price_tokens_attempted": 12,
+  "request_attempts": 40,
+  "cache_hits": 0,
+  "trade_markets_truncated": 8,
+  "failures_count": 0,
+  "data_quality": [
+    {
+      "table": "nba_events",
+      "raw_rows": 20,
+      "unique_rows": 20,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 14,
+      "notes": "One row per unique NBA event."
+    },
+    {
+      "table": "nba_markets",
+      "raw_rows": 9,
+      "unique_rows": 9,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 18,
+      "notes": "Moneyline markets only when --moneyline-only is used."
+    },
+    {
+      "table": "nba_trades",
+      "raw_rows": 13452,
+      "unique_rows": 13452,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 15,
+      "notes": "Observed trade rows; capped pages can truncate history."
+    },
+    {
+      "table": "nba_prices",
+      "raw_rows": 196,
+      "unique_rows": 196,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 9,
+      "notes": "Sampled prices, NOT historical orderbooks."
+    }
+  ],
+  "discovery": {
+    "event_pages": 1,
+    "event_discovery_exhausted": false,
+    "discovered_ids_scanned": 20
+  },
+  "limits": {
+    "max_events": 20,
+    "max_event_pages": 15,
+    "max_markets": 30,
+    "max_trade_pages": 3,
+    "max_price_pages": 2,
+    "max_price_tokens": 12
+  },
+  "limitations": [
+    "May be incomplete due to pagination/event caps and historical availability.",
+    "Prices are sampled, not historical order book depth.",
+    "Polymarket market settlement is not an independently validated NBA final score.",
+    "Taker-only v2 trade feed is not an on-chain complete-fill audit."
+  ],
+  "run_dir": "data/runs/20261106T112742Z"
+}

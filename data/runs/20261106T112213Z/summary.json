@@ -1,0 +1,77 @@
+{
+  "created_at_utc": "2026-11-06T11:22:27+00:00",
+  "scope": "NBA game events",
+  "market_filter": "moneyline",
+  "event_count": 8,
+  "market_count": 24,
+  "markets_trade_attempted": 8,
+  "trade_rows": 80,
+  "price_rows": 42,
+  "price_tokens_attempted": 4,
+  "request_attempts": 13,
+  "cache_hits": 0,
+  "trade_markets_truncated": 0,
+  "failures_count": 0,
+  "data_quality": [
+    {
+      "table": "nba_events",
+      "raw_rows": 8,
+      "unique_rows": 8,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 14,
+      "notes": "One row per unique NBA event."
+    },
+    {
+      "table": "nba_markets",
+      "raw_rows": 24,
+      "unique_rows": 24,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 18,
+      "notes": "Moneyline markets only when --moneyline-only is used."
+    },
+    {
+      "table": "nba_trades",
+      "raw_rows": 80,
+      "unique_rows": 80,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 15,
+      "notes": "Observed trade rows; capped pages can truncate history."
+    },
+    {
+      "table": "nba_prices",
+      "raw_rows": 42,
+      "unique_rows": 42,
+      "duplicates_removed": 0,
+      "critical_missing_rows": 0,
+      "invalid_value_rows": 0,
+      "columns": 9,
+      "notes": "Sampled prices, NOT historical orderbooks."
+    }
+  ],
+  "discovery": {
+    "event_pages": 1,
+    "event_discovery_exhausted": false,
+    "discovered_ids_scanned": 24
+  },
+  "limits": {
+    "max_events": 8,
+    "max_event_pages": 15,
+    "max_markets": 8,
+    "max_trade_pages": 2,
+    "max_price_pages": 2,
+    "max_price_tokens": 4
+  },
+  "limitations": [
+    "May be incomplete due to pagination/event caps and historical availability.",
+    "Prices are sampled, not historical order book depth.",
+    "Polymarket market settlement is not an independently validated NBA final score.",
+    "Taker-only v2 trade feed is not an on-chain complete-fill audit."
+  ],
+  "run_dir": "data/runs/20261106T112213Z"
+}

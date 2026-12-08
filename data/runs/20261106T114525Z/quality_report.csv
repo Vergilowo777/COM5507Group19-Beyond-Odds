@@ -1,0 +1,5 @@
+﻿table,raw_rows,unique_rows,duplicates_removed,critical_missing_rows,invalid_value_rows,columns,notes
+nba_events,150,150,0,0,0,14,One row per unique NBA event.
+nba_markets,55,55,0,0,0,18,Moneyline markets only when --moneyline-only is used.
+nba_trades,80038,80038,0,0,0,15,Observed trade rows; capped pages can truncate history.
+nba_prices,332,332,0,0,0,9,"Sampled prices, NOT historical orderbooks."

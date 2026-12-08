@@ -1,0 +1,73 @@
+{
+  "run_directory": "data/runs/20261106T114812Z",
+  "summary_matches_csv": true,
+  "summary_mismatches": {},
+  "metrics": {
+    "events": 150,
+    "markets": 55,
+    "trades": 161417,
+    "prices": 332,
+    "duplicate_event_ids": 0,
+    "duplicate_market_ids": 0,
+    "duplicate_condition_ids": 0,
+    "markets_with_unknown_event": 0,
+    "trades_with_unknown_market": 0,
+    "trades_with_unknown_condition": 0,
+    "trades_with_market_condition_mismatch": 0,
+    "trades_with_event_mismatch": 0,
+    "trades_with_token_mismatch": 0,
+    "trades_with_invalid_price": 0,
+    "trades_with_invalid_size": 0,
+    "trades_with_invalid_timestamp": 0,
+    "prices_with_unknown_condition": 0,
+    "prices_with_token_mismatch": 0,
+    "prices_with_invalid_price": 0,
+    "prices_with_invalid_timestamp": 0,
+    "events_with_no_moneyline_market": 95,
+    "markets_without_trade_rows": 0,
+    "markets_without_price_rows": 45,
+    "truncated_markets": 4,
+    "trades_min_time_utc": "2026-10-24T07:25:18+00:00",
+    "trades_max_time_utc": "2026-11-06T05:52:15+00:00"
+  },
+  "truncated_market_details": [
+    {
+      "market_id": "6167325",
+      "question": "76ers vs. Hornets",
+      "trade_rows": 6000,
+      "trade_pages": 12
+    },
+    {
+      "market_id": "6110056",
+      "question": "Lakers vs. Warriors",
+      "trade_rows": 6000,
+      "trade_pages": 12
+    },
+    {
+      "market_id": "6101711",
+      "question": "Knicks vs. 76ers",
+      "trade_rows": 6000,
+      "trade_pages": 12
+    },
+    {
+      "market_id": "6071103",
+      "question": "Cavaliers vs. Hawks",
+      "trade_rows": 6000,
+      "trade_pages": 12
+    }
+  ],
+  "source_table_rows": {
+    "nba_events.csv": 150,
+    "nba_markets.csv": 55,
+    "nba_trades.csv": 161417,
+    "nba_prices.csv": 332
+  },
+  "limitations": [
+    "A 0-truncation mark only means the API reported no next page within the configured cap.",
+    "NBA event discovery was not exhausted unless summary.json says so.",
+    "Market close/settlement is not an independently validated NBA game score.",
+    "Trade data is taker-side observed data, not a verified complete on-chain record.",
+    "Price series are sampled, not historical order book snapshots.",
+    "An absent game-level join must be resolved before claiming one event equals one NBA game."
+  ]
+}

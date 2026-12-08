@@ -1,0 +1,65 @@
+{
+  "batch": "2026-11-06",
+  "schema": 1,
+  "fatigue": {
+    "workbook": "nba_疲劳策略数据(1).xlsx",
+    "sheet": "08_交易明细",
+    "rows": 195,
+    "sha256": "b1c53b229237b453d11158d7274c26ea0b4e9aa99f0b9a1250253daecfc67fe4",
+    "reported_market_scope": 2808
+  },
+  "social": {
+    "workbook": "nba_社媒信号数据(1).xlsx",
+    "sheet": "05_K3交易明细",
+    "rows": 35,
+    "sha256": "b107e65ad9ffd422c01177ab9e374b6d4003aae96509d7dddd8229e34ef67404",
+    "reported_market_scope": 216,
+    "post_rows": 818,
+    "unique_post_ids": 492,
+    "qualifying_raw_rows": 219,
+    "qualifying_unique_posts": 134,
+    "dual_signal_games": 5
+  },
+  "social_prototypes": [
+    [
+      "伤病帖≥1 → 买被讨论队(T-24h)",
+      108,
+      0.0633,
+      "56%",
+      0.519,
+      0.2735
+    ],
+    [
+      "伤病帖≥2 → 买被讨论队(T-24h)",
+      83,
+      0.0963,
+      "57%",
+      0.514,
+      0.217
+    ],
+    [
+      "伤病帖≥3 → 买被讨论队(T-24h)",
+      35,
+      0.2051,
+      "60%",
+      0.515,
+      0.1467
+    ],
+    [
+      "伤病帖≥1 → 买对侧(顺社媒, 反向验证)",
+      108,
+      -0.1268,
+      "44%",
+      "—",
+      0.888
+    ],
+    [
+      "伤病帖≥1 且无价格冲击 → 买被讨论队",
+      93,
+      0.1143,
+      "60%",
+      0.539,
+      0.1455
+    ]
+  ]
+}

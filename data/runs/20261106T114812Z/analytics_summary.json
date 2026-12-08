@@ -1,0 +1,30 @@
+{
+  "source_run": "data/runs/20261106T114812Z",
+  "source_collection_time_utc": "2026-11-06T11:49:35+00:00",
+  "market_rows": 55,
+  "tokens_with_trade_executions": 110,
+  "hourly_outcome_buckets": 4850,
+  "observed_trade_rows_accepted": 161417,
+  "observed_trade_rows_in_source": 161417,
+  "markets_with_trades_but_no_api_price_rows": 45,
+  "rejected_rows": {
+    "unknown_market": 0,
+    "invalid_numeric": 0,
+    "invalid_timestamp": 0,
+    "invalid_token": 0
+  },
+  "outputs": [
+    "nba_market_analytics.csv",
+    "nba_token_analytics.csv",
+    "nba_trade_hourly.csv",
+    "nba_analytics_for_ppt.md"
+  ],
+  "caveats": [
+    "These charts are built from recorded trade execution prices, NOT historical midquotes or order book prices.",
+    "Hourly VWAP is computed as sum(price * size_shares) / sum(size_shares) for observed trades in an hour.",
+    "Observed price times shares is a derived approximate notional, NOT independently verified official trading volume.",
+    "The source collector used taker-only trade data; absence of page truncation does not prove full chain coverage.",
+    "No NBA final results are independently matched here; no winning accuracy/backtest performance is claimed.",
+    "Equal timestamps use CSV order; within-second open/close order is not guaranteed."
+  ]
+}

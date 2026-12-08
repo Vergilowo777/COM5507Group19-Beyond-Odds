@@ -1,0 +1,21 @@
+﻿event_id,slug,title,game_id,game_start_time,start_date,end_date,closed,active,volume,liquidity,n_markets,tags,source
+1281960,nba-mia-gsw-2026-11-05-exact-margin,Heat vs. Warriors - Exact Margin,20024065,2026-11-06 03:00:00+00,2026-10-30T07:29:22Z,2026-11-06T03:00:00Z,True,True,15.101,0,11,sports|nba|games,Gamma
+1281959,nba-orl-phx-2026-11-05-exact-margin,Magic vs. Suns - Exact Margin,20024064,2026-11-06 02:00:00+00,2026-10-30T07:29:22Z,2026-11-06T02:00:00Z,True,True,10.101,0,11,sports|nba|games,Gamma
+1281828,nba-mia-gsw-2026-11-05,Heat vs. Warriors,20024065,2026-11-06 03:00:00+00,2026-10-30T06:51:22Z,2026-11-06T03:00:00Z,True,True,4563752.032363,,480,sports|nba|games|basketball,Gamma
+1281827,nba-orl-phx-2026-11-05,Magic vs. Suns,20024064,2026-11-06 02:00:00+00,2026-10-30T06:51:20Z,2026-11-06T02:00:00Z,True,True,2635147.066741,,474,sports|nba|games|basketball,Gamma
+1276349,nba-mia-lac-2026-11-04-exact-margin,Heat vs. Clippers - Exact Margin,20024063,2026-11-05 03:30:00+00,2026-10-29T07:30:00Z,2026-11-05T03:30:00Z,True,True,10.100999999999999,,11,sports|nba|games,Gamma
+1276346,nba-lal-sac-2026-11-04-exact-margin,Lakers vs. Kings - Exact Margin,20024062,2026-11-05 03:00:00+00,2026-10-29T07:29:46Z,2026-11-05T03:00:00Z,True,True,10.100999999999999,,11,sports|nba|games,Gamma
+1276345,nba-dal-sas-2026-11-04-exact-margin,Mavericks vs. Spurs - Exact Margin,20024061,2026-11-05 02:30:00+00,2026-10-29T07:29:48Z,2026-11-05T02:30:00Z,True,True,10.100999999999999,,11,sports|nba|games,Gamma
+1276344,nba-por-phx-2026-11-04-exact-margin,Trail Blazers vs. Suns - Exact Margin,20024060,2026-11-05 02:00:00+00,2026-10-29T07:29:42Z,2026-11-05T02:00:00Z,True,True,1.0101,,11,sports|nba|games,Gamma
+1276343,nba-tor-den-2026-11-04-exact-margin,Raptors vs. Nuggets - Exact Margin,20024059,2026-11-05 02:00:00+00,2026-10-29T07:29:42Z,2026-11-05T02:00:00Z,True,True,1.0101,,11,sports|nba|games,Gamma
+1276339,nba-min-hou-2026-11-04-exact-margin,Timberwolves vs. Rockets - Exact Margin,20024058,2026-11-05 01:30:00+00,2026-10-29T07:29:24Z,2026-11-05T01:30:00Z,True,True,,0,11,sports|nba|games,Gamma
+1276338,nba-cle-okc-2026-11-04-exact-margin,Cavaliers vs. Thunder - Exact Margin,20024057,2026-11-05 01:00:00+00,2026-10-29T07:29:24Z,2026-11-05T01:00:00Z,True,True,,0,11,sports|nba|games,Gamma
+1276337,nba-uta-nop-2026-11-04-exact-margin,Jazz vs. Pelicans - Exact Margin,20024056,2026-11-05 01:00:00+00,2026-10-29T07:29:21Z,2026-11-05T01:00:00Z,True,True,,0,11,sports|nba|games,Gamma
+1276336,nba-ind-mem-2026-11-04-exact-margin,Pacers vs. Grizzlies - Exact Margin,20024055,2026-11-05 01:00:00+00,2026-10-29T07:29:24Z,2026-11-05T01:00:00Z,True,True,,0,11,sports|nba|games,Gamma
+1276208,nba-mia-lac-2026-11-04,Heat vs. Clippers,20024063,2026-11-05 03:30:00+00,2026-10-29T06:51:24Z,2026-11-05T03:30:00Z,True,True,3292928.5691330004,,506,sports|nba|games|basketball,Gamma
+1276207,nba-lal-sac-2026-11-04,Lakers vs. Kings,20024062,2026-11-05 03:00:00+00,2026-10-29T06:51:25Z,2026-11-05T03:00:00Z,True,True,1398742.517534,,475,sports|nba|games|basketball,Gamma
+1276206,nba-dal-sas-2026-11-04,Mavericks vs. Spurs,20024061,2026-11-05 02:30:00+00,2026-10-29T06:51:22Z,2026-11-05T02:30:00Z,True,True,1376806.6825299999,,485,sports|nba|games|basketball,Gamma
+1276205,nba-por-phx-2026-11-04,Trail Blazers vs. Suns,20024060,2026-11-05 02:00:00+00,2026-10-29T06:51:22Z,2026-11-05T02:00:00Z,True,True,1198501.383649,,463,sports|nba|games|basketball,Gamma
+1276204,nba-tor-den-2026-11-04,Raptors vs. Nuggets,20024059,2026-11-05 02:00:00+00,2026-10-29T06:51:20Z,2026-11-05T02:00:00Z,True,True,839965.572904,,459,sports|nba|games|basketball,Gamma
+1276203,nba-min-hou-2026-11-04,Timberwolves vs. Rockets,20024058,2026-11-05 01:30:00+00,2026-10-29T06:51:19Z,2026-11-05T01:30:00Z,True,True,1692507.515805,,482,sports|nba|games|basketball,Gamma
+1276202,nba-cle-okc-2026-11-04,Cavaliers vs. Thunder,20024057,2026-11-05 01:00:00+00,2026-10-29T06:51:19Z,2026-11-05T01:00:00Z,True,True,1680740.844384,,484,sports|nba|games|basketball,Gamma

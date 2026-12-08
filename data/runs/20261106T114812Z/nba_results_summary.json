@@ -1,0 +1,25 @@
+{
+  "source_run": "data/runs/20261106T114812Z",
+  "market_count": 55,
+  "scoreboard_games_retrieved": 205,
+  "scoreboard_days_requested": 38,
+  "scoreboard_day_failures": 0,
+  "match_status_counts": {
+    "matched_final": 55
+  },
+  "verified_completed_market_results": 55,
+  "final_markets_with_mapped_outcome": 55,
+  "caveats": [
+    "Only unambiguous two-team + exact US Eastern calendar date matches are automatic.",
+    "ESPN is an independent scoreboard source, not Polymarket settlement evidence.",
+    "No causal prediction accuracy, trading performance, or full-market completeness is inferred.",
+    "ESPN endpoint availability and usage conditions must be checked before any public deployment."
+  ],
+  "outputs": [
+    "nba_espn_games.csv",
+    "nba_market_results.csv",
+    "nba_results_fetch_log.csv",
+    "nba_results_summary.json",
+    "nba_results_for_ppt.md"
+  ]
+}

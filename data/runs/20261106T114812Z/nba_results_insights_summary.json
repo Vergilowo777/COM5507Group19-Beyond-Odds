@@ -1,0 +1,30 @@
+{
+  "source_run": "data/runs/20261106T114812Z",
+  "lookback_hours": 24.0,
+  "market_count": 55,
+  "matched_final_markets": 55,
+  "markets_with_any_pretipoff_trades": 55,
+  "markets_with_winner_token_pretipoff_price": 55,
+  "markets_with_both_outcomes_pretipoff_trades": 55,
+  "truncated_market_count": 4,
+  "trade_rows_scanned": 161417,
+  "rejected_trade_rows": {
+    "unknown_market": 0,
+    "invalid_datetime": 0,
+    "invalid_trade": 0,
+    "unknown_token": 0
+  },
+  "outputs": [
+    "nba_results_insights.csv",
+    "nba_results_insights_summary.json",
+    "nba_results_insights_for_ppt.md"
+  ],
+  "caveats": [
+    "Game outcomes are ESPN-reported scores matched by teams and Eastern game date, not Polymarket settlement.",
+    "Pre-tipoff window uses ESPN tipoff scheduled time, not verified actual jump-ball time.",
+    "Only observed trade executions are used; missing executions do not imply missing quotes or no trades on chain.",
+    "Last observed execution can be stale and is NOT a timestamp-synchronized quote; other outcome prices may be from a different time.",
+    "The capture is partial for some markets and the taker-only feed is not a full chain audit.",
+    "No forecast accuracy, investment returns, profitability, or causal inference is asserted."
+  ]
+}

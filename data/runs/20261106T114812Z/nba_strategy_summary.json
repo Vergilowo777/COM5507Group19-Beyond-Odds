@@ -1,0 +1,43 @@
+{
+  "source_run": "data/runs/20261106T114812Z",
+  "matched_markets": 55,
+  "markets_truncated": 4,
+  "trade_rows_scanned": 161417,
+  "trade_rows_rejected": {},
+  "pre_tipoff_cutoff_hours": 2,
+  "momentum_cutoff_hours": 6,
+  "momentum_history_hours": 24,
+  "max_staleness_min": 180,
+  "history_max_staleness_min": 360,
+  "max_inter_outcome_timestamp_gap_min": 120,
+  "pair_sum_tolerance": 0.15,
+  "exclude_truncated_by_default": true,
+  "eligible_markets_at_entry_cutoff": 51,
+  "eligible_momentum_market_signals": 13,
+  "calibration_market_count": 51,
+  "diagnostic_brier_normalized_trade_proxy": 0.193183,
+  "strategy_signal_counts": {
+    "favorite": 45,
+    "underdog": 45,
+    "momentum": 13,
+    "reversal": 13
+  },
+  "outputs": [
+    "nba_strategy_signals.csv",
+    "nba_strategy_metrics.csv",
+    "nba_strategy_eligibility.csv",
+    "nba_strategy_calibration.csv",
+    "nba_strategy_summary.json",
+    "nba_strategy_for_ppt.md"
+  ],
+  "warnings": [
+    "Entry prices are last observed trade executions as of a cutoff, not executable asks or synchronized quotes. Profits/ROI are optimistic scenario proxies and must not be marketed as realized or backtested executable returns.",
+    "No look-ahead in signal or entry selection; winner labels are used only after signal generation for retrospective scoring.",
+    "The ESPN game time is scheduled tipoff, not independently verified actual jump ball.",
+    "Market selection and numeric thresholds are exploratory and may have selection bias; earlier/later temporal split is descriptive, not a genuine untouched out-of-sample test.",
+    "Taker-only trade feed may omit fills, and pagination or missing pregame history can alter signal eligibility.",
+    "Cost stress is a fixed extra entry-price assumption per share, NOT a verified spread/slippage/fees model.",
+    "Brier score uses normalized, possibly asynchronous trade prices; it is diagnostic only, not valid official forecast accuracy.",
+    "This code makes no trades, never requests API keys, and does not provide investment/betting advice."
+  ]
+}

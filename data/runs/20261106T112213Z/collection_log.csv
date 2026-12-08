@@ -1,0 +1,14 @@
+﻿requested_at_utc,source,endpoint,http_status,attempt,elapsed_ms,row_count,cache_hit,cursor_hash,error,trace_id
+2026-11-06T11:22:14+00:00,https://gamma-api.polymarket.com,/events/keyset,200,1,905,50,0,,,
+2026-11-06T11:22:15+00:00,https://data-api.polymarket.com,/v2/trades,200,1,442,15,0,,,1885e453c8b84063a8a26af1b635d12b
+2026-11-06T11:22:16+00:00,https://data-api.polymarket.com,/v2/prices-history,200,1,590,11,0,,,da47274b88df405f9637c7fd984bf3be
+2026-11-06T11:22:17+00:00,https://data-api.polymarket.com,/v2/prices-history,200,1,463,11,0,,,88633709db7644e9a2cd3883afe4654b
+2026-11-06T11:22:18+00:00,https://data-api.polymarket.com,/v2/trades,200,1,493,5,0,,,9737260319fa475b9d454e6401be8e9d
+2026-11-06T11:22:19+00:00,https://data-api.polymarket.com,/v2/prices-history,200,1,546,10,0,,,af9e2a42846d4974817b48aa1f69351b
+2026-11-06T11:22:20+00:00,https://data-api.polymarket.com,/v2/prices-history,200,1,454,10,0,,,cff615bb164146d0ad8209de72da076b
+2026-11-06T11:22:21+00:00,https://data-api.polymarket.com,/v2/trades,200,1,377,4,0,,,497fdbd29f91409ea4f402a761e9d6d7
+2026-11-06T11:22:22+00:00,https://data-api.polymarket.com,/v2/trades,200,1,391,11,0,,,22a3abdc99b74c04a22af734cc4ec8db
+2026-11-06T11:22:23+00:00,https://data-api.polymarket.com,/v2/trades,200,1,436,5,0,,,09808f36b0da4ad8ac9b5bfb80011cb2
+2026-11-06T11:22:24+00:00,https://data-api.polymarket.com,/v2/trades,200,1,388,4,0,,,784d516c643544899ca4059d2e52bc18
+2026-11-06T11:22:25+00:00,https://data-api.polymarket.com,/v2/trades,200,1,509,30,0,,,e9d22089100843d6b31046c85a9063d9
+2026-11-06T11:22:26+00:00,https://data-api.polymarket.com,/v2/trades,200,1,500,6,0,,,e0e24024279b4c8bb4c32fb8904d3c40

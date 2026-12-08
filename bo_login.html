@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>登录 | Beyond Odds</title>
+<style nonce="__NONCE__">
+:root{font-family:Geist,Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#f2f5fa;background:#0b1321}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:28px}
+main{display:grid;grid-template-columns:1fr 1fr;width:min(940px,100%);overflow:hidden;border:1px solid #2a3b54;border-radius:20px;background:#101b2c}
+.identity{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;min-height:490px;padding:clamp(32px,6vw,58px);isolation:isolate;background:radial-gradient(ellipse at 20% 10%,#2a4568,transparent 72%),#132238;border-top:3px solid #ffcb66}
+.identity::before,.identity::after{position:absolute;content:"";border:1px solid #54749e;border-radius:50%;width:430px;height:430px;top:-215px;right:-160px;opacity:.5;z-index:-1}
+.identity::after{width:510px;height:510px;top:-255px;right:-201px}
+.brand{font-size:clamp(2.4rem,6vw,4.55rem);font-weight:750;letter-spacing:-.075em;line-height:1;margin:0}
+.identity p:last-child{margin:15px 0 0;color:#b8c7da;font-size:1rem}
+.login{display:flex;flex-direction:column;justify-content:center;padding:clamp(23px,4.8vw,56px)}
+h1{font-size:1.95rem;font-weight:680;letter-spacing:-.05em;margin:0 0 26px}
+label{display:block;font-size:.94rem;font-weight:650;margin:0 0 9px}
+input,button{font:inherit}
+input{padding:0 13px;width:100%;height:49px;border:1px solid #455873;border-radius:9px;background:#0b1321;color:#f2f5fa}
+input::placeholder{color:#a2b1c4}
+input:focus-visible,button:focus-visible{outline:2px solid #8dc8ff;outline-offset:3px}
+input[aria-invalid="true"]{border-color:#ffaea5}
+.password{position:relative}
+.password input{padding-right:86px}
+#toggle{position:absolute;right:7px;top:6px;height:37px;border:0;background:transparent;color:#a8d3ff;padding:0 9px;border-radius:5px;cursor:pointer;font-size:.85rem}
+.error{min-height:1.25rem;margin:7px 0 10px;color:#ffb4a9;font-size:.83rem}
+.status{min-height:1.4rem;color:#ffb4a9;font-size:.87rem;margin:0 0 9px}
+.status[data-busy="true"]{color:#a8d3ff}
+#submit{min-height:48px;border:0;border-radius:9px;background:#ffcb66;color:#1d1a15;width:100%;font-weight:750;cursor:pointer}
+#submit:disabled{cursor:wait;opacity:.74}
+@media(max-width:680px){body{padding:16px}main{grid-template-columns:1fr}.identity{min-height:auto;padding:30px}.identity p:last-child{margin-top:9px}.login{padding:27px}h1{margin-bottom:22px}}
+</style>
+<main>
+  <div class="identity">
+    <p class="brand">Beyond Odds</p>
+    <p>NBA 赛况与量化研究</p>
+  </div>
+  <section class="login" aria-labelledby="heading">
+    <h1 id="heading">登录</h1>
+    <form id="login-form" action="/login" method="post" novalidate>
+      <input type="hidden" name="csrf" value="__LOGIN_PROOF__">
+      <label for="identity">邮箱或用户名</label>
+      <input id="identity" name="identity" type="text" autocomplete="username" autocapitalize="none"
+             spellcheck="false" maxlength="254" placeholder="输入邮箱或用户名" required aria-describedby="identity-error">
+      <p class="error" id="identity-error" aria-live="polite"></p>
+      <label for="password">密码</label>
+      <div class="password">
+        <input id="password" name="password" type="password" autocomplete="current-password"
+               maxlength="256" placeholder="输入密码" required aria-describedby="password-error">
+        <button id="toggle" type="button" aria-pressed="false" aria-controls="password">显示密码</button>
+      </div>
+      <p class="error" id="password-error" aria-live="polite"></p>
+      <p class="status" id="form-status" role="status" aria-live="polite"></p>
+      <button id="submit" type="submit">登录</button>
+    </form>
+  </section>
+</main>
+<script nonce="__NONCE__">
+const form = document.querySelector("#login-form");
+const identity = document.querySelector("#identity");
+const password = document.querySelector("#password");
+const submit = document.querySelector("#submit");
+const toggle = document.querySelector("#toggle");
+const status = document.querySelector("#form-status");
+let busy = false;
+for (const field of [identity, password]) {
+  field.addEventListener("input", () => {
+    setError(field, "");
+    if (!busy) status.textContent = "";
+  });
+}
+
+function setError(field, message) {
+  document.querySelector("#" + field.id + "-error").textContent = message;
+  field.setAttribute("aria-invalid", message ? "true" : "false");
+}
+
+toggle.addEventListener("click", () => {
+  const visible = password.type === "password";
+  password.type = visible ? "text" : "password";
+  toggle.textContent = visible ? "隐藏密码" : "显示密码";
+  toggle.setAttribute("aria-pressed", String(visible));
+});
+
+function setBusy(value) {
+  busy = value;
+  form.setAttribute("aria-busy", String(value));
+  submit.disabled = value;
+  submit.textContent = value ? "登录中…" : "登录";
+  status.dataset.busy = String(value);
+}
+
+form.addEventListener("submit", async event => {
+  event.preventDefault();
+  if (busy) return;
+  status.textContent = "";
+  setError(identity, "");
+  setError(password, "");
+  identity.value = identity.value.trim();
+  let first = null;
+  if (!identity.value) {
+    setError(identity, "请输入邮箱或用户名。");
+    first = identity;
+  } else if (identity.value.includes("@") && !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(identity.value)) {
+    setError(identity, "请输入有效的邮箱地址。");
+    first = identity;
+  }
+  if (!password.value) {
+    setError(password, "请输入密码。");
+    first = first || password;
+  }
+  if (first) {
+    first.focus();
+    return;
+  }
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 12000);
+  let navigating = false;
+  setBusy(true);
+  status.textContent = "正在验证账号…";
+  try {
+    const response = await fetch("/login", {
+      method: "POST",
+      credentials: "same-origin",
+      body: new URLSearchParams(new FormData(form)),
+      signal: controller.signal,
+    });
+    const data = await response.json().catch(() => ({}));
+    if (response.ok && data.ok) {
+      navigating = true;
+      window.location.replace("/");
+      return;
+    }
+    if (response.status === 400 && data.fields) {
+      setError(identity, data.fields.identity || "");
+      setError(password, data.fields.password || "");
+      (data.fields.identity ? identity : password).focus();
+      status.textContent = "请检查标记的输入项。";
+    } else if (response.status === 401) {
+      status.textContent = "账号或密码错误，请重新输入。";
+      password.focus();
+    } else if (response.status >= 500) {
+      status.textContent = "暂时无法连接登录服务，请稍后再试。";
+    } else {
+      status.textContent = typeof data.message === "string" ? data.message : "登录未完成，请重新尝试。";
+    }
+  } catch {
+    status.textContent = "网络连接失败，请检查连接后重试。";
+  } finally {
+    clearTimeout(timer);
+    if (!navigating) setBusy(false);
+  }
+});
+</script>
+</html>

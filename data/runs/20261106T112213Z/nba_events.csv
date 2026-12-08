@@ -1,0 +1,9 @@
+﻿event_id,slug,title,game_id,game_start_time,start_date,end_date,closed,active,volume,liquidity,n_markets,tags,source
+10365,nba-dailies-2024-04-20,NBA,,2024-04-20 19:30:00+00,2024-04-16T01:10:17.106438Z,2024-04-20T12:00:00Z,True,True,24081.327472,,4,nba|basketball|sports|all,Gamma
+10393,nba-dailies-2024-04-22,NBA,,2024-04-22 23:00:00+00,2024-04-22T16:05:49.963552Z,2024-04-22T12:00:00Z,True,True,37226.426549,,3,nba|basketball|sports|all,Gamma
+10436,nba-dailies-2024-04-23,NBA,,2024-04-23 23:30:00+00,2024-04-22T18:10:11.524881Z,2024-04-23T12:00:00Z,True,True,52656.159973,,3,nba|sports|basketball|all,Gamma
+10456,nba-dailies-2024-04-24,NBA,,2024-04-25 01:30:00+00,2024-04-23T16:05:21.481926Z,2024-04-24T12:00:00Z,True,True,6926.009547,,2,nba|basketball|sports|all,Gamma
+10468,nba-dailies-2024-04-25,NBA,,2024-04-25 23:00:00+00,2024-04-24T19:05:28.013555Z,2024-04-25T12:00:00Z,True,True,19790.492704,,3,sports|basketball|nba|all,Gamma
+10476,nba-dailies-2024-04-26,NBA,,2024-04-26 21:30:00+00,2024-04-25T15:35:15.838877Z,2024-04-26T12:00:00Z,True,True,52688.818206,,3,sports|basketball|nba|all,Gamma
+10492,nba-dailies-2024-04-27,NBA,,2024-04-27 17:00:00+00,2024-04-26T17:46:04.847778Z,2024-04-27T12:00:00Z,True,True,53901.174671,,4,nba|basketball|all,Gamma
+10495,nbanba-dailies-2024-04-28,NBA,,2024-04-28 17:00:00+00,2024-04-27T20:35:35.99054Z,2024-04-28T12:00:00Z,True,True,33367.14918,,4,nba|nba-championship|sports|all,Gamma
