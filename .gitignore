@@ -1,0 +1,26 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/.ssh/
+**/secrets.toml
+**/credentials.json
+**/id_rsa*
+**/id_ed25519*
+# Python/runtime
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.log
+*.sqlite-wal
+*.sqlite-shm
+# Unreviewed private evidence
+private/
+private_evidence/
